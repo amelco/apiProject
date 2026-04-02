@@ -6,7 +6,7 @@ authors = ["Andre Bezerra <amelco.herman@gmail.com>"]
 
 [tool.poetry.dependencies]
 python = "^3.8"
-Django = "^3.2.4"
+Django = "^4.2.29"
 djangorestframework = "^3.12.4"
 psycopg2-binary = "^2.8.6"
 
